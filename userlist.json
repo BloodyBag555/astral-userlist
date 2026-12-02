@@ -4,7 +4,9 @@
 	"message": "",
 	"rev":10,
 	"disabled": [""],
-	"banned":[""],
+	"banned":[
+		{"id": "76561198120575634", "reason": "BannedListTest"}
+		],
 	"allowed": [
 		{ "id": "76561198120575634", "note": "Dev" },
 		{ "id": "76561198978655816", "note": "奶味" },
