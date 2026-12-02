@@ -5,7 +5,6 @@
 	"rev":10,
 	"disabled": [""],
 	"banned":[
-		{ "id": "", "reason": "BannedListTest" }
 		],
 	"allowed": [
 		{ "id": "76561198120575634", "note": "Dev" },
