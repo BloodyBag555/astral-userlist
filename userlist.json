@@ -1,8 +1,8 @@
 {
-	"version": "1.0.13.7",
+	"version": "1.0.13.6",
 	"download_url": "",
 	"message": "",
-	"rev":11,
+	"rev":10,
 	"disabled": [""],
 	"banned":[""],
 	"allowed": [
