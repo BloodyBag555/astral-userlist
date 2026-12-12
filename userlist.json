@@ -2,8 +2,8 @@
 	"version": "1.0.13.7",
 	"download_url": "",
 	"message": "",
-	"rev":11,
-	"disabled": [""],
+	"rev":12,
+	"disabled": ["outfit,name,weapon"],
 	"banned":[""],
 	"allowed": [
 		{ "id": "76561198120575634", "note": "Dev" },
