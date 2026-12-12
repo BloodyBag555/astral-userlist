@@ -3,7 +3,7 @@
 	"download_url": "",
 	"message": "",
 	"rev":12,
-	"disabled": ["outfit,name,weapon"],
+	"disabled": ["outfit,weapon"],
 	"banned":[""],
 	"allowed": [
 		{ "id": "76561198120575634", "note": "Dev" },
