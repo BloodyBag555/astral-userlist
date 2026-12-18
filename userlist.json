@@ -1,9 +1,9 @@
 {
-	"version": "1.0.13.7",
+	"version": "1.0.14",
 	"download_url": "",
 	"message": "",
-	"rev":12,
-	"disabled": ["outfit,weapon,wire"],
+	"rev":13,
+	"disabled": [""],
 	"banned":[""],
 	"allowed": [
 		{ "id": "76561198120575634", "note": "Dev" },
